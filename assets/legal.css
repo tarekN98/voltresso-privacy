@@ -82,7 +82,7 @@ h1 { color: var(--text1); font-size: clamp(32px, 5vw, 46px); line-height: 1.08; 
 .meta + .meta { margin-top: 4px; }
 
 /* ── Layout: contents column beside the reading column ─────────────── */
-.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; padding-bottom: 72px; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0; padding-bottom: 72px; }
 @media (min-width: 1000px) {
   .layout { grid-template-columns: 232px minmax(0, 720px); column-gap: 64px; row-gap: 0; justify-content: center; }
   .page-head { grid-column: 1 / -1; }
@@ -102,7 +102,7 @@ h1 { color: var(--text1); font-size: clamp(32px, 5vw, 46px); line-height: 1.08; 
   padding: 7px 0 7px 14px; margin-left: -1px; border-left: 2px solid transparent;
 }
 .toc a:hover { color: var(--text1); border-left-color: var(--brand); }
-.toc-fold { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+.toc-fold { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 28px; }
 .toc-fold summary { cursor: pointer; color: var(--text1); font-weight: 600; font-size: 15px; padding: 14px 18px; min-height: 48px; list-style: none; display: flex; justify-content: space-between; align-items: center; }
 .toc-fold summary::-webkit-details-marker { display: none; }
 .toc-fold summary::after { content: "+"; color: var(--link); font-size: 20px; line-height: 1; }
