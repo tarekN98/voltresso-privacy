@@ -71,7 +71,7 @@
 <header>
   <div class="eyebrow">VOLTRESSO</div>
   <h1>Privacy Policy</h1>
-  <p class="effective">Effective: June 21, 2026 · Last updated: June 21, 2026</p>
+  <p class="effective">Effective: December 22, 2026 · Last updated: December 22, 2026</p>
 </header>
 
 <p>This Privacy Policy explains what personal information Voltresso collects, how we use it, who we share it with, and what rights you have. We've tried to write it in plain language. If anything is unclear, email us at <a href="mailto:voltresso@zohomail.eu">voltresso@zohomail.eu</a>.</p>
@@ -119,6 +119,7 @@
   <li>Volt chat history (conversations with Volt, our in-app brewing companion)</li>
   <li>Scanned coffee bag history (brand, origin, roast date — see Section 3.5)</li>
   <li>Volt Local's learning state (goals, memory, recent topics)</li>
+  <li>Your position on the café map, if you allow location (see Section 3.9)</li>
 </ul>
 <p>This data is cleared if you uninstall the app or sign out.</p>
 
@@ -142,9 +143,9 @@
 <p>We do track aggregate usage counts (messages per month) on our servers solely to enforce monthly limits — these counters store no message content.</p>
 
 <h3>3.5 Camera and photos</h3>
-<p>Voltresso accesses your camera and photo library for two purposes:</p>
+<p>Voltresso uses your camera and your phone's photo picker for two purposes:</p>
 <ul>
-  <li><strong>Avatar upload</strong>: When you choose to upload a profile picture, the photo is uploaded to our Supabase Storage and stored at a path tied to your user ID. The avatar storage bucket is publicly readable (anyone with the exact URL can fetch the image), so you should treat your uploaded avatar as content you are comfortable being potentially shareable.</li>
+  <li><strong>Avatar upload</strong>: When you choose a profile picture, your phone's own photo picker opens. Voltresso receives only the one photo you pick and has no access to the rest of your photo library, so it does not ask for photo library permission. The photo is uploaded to our Supabase Storage and stored at a path tied to your user ID. The avatar storage bucket is publicly readable (anyone with the exact URL can fetch the image), so you should treat your uploaded avatar as content you are comfortable being potentially shareable.</li>
   <li><strong>Bag barcode scanning</strong>: When you scan a coffee bag barcode, your device camera reads the barcode number. No photo is taken, stored, or uploaded — only the decoded barcode number leaves your device. The barcode is sent to the open-data project <strong>Open Food Facts</strong> (operated by a French non-profit) to look up product information.</li>
 </ul>
 
@@ -166,6 +167,19 @@
 
 <h3>3.8 Network metadata</h3>
 <p>Like any internet service, our servers see your IP address when you make a request. We use IP addresses for rate-limiting (preventing abuse) in a short-lived counter table that is automatically purged hourly. IP addresses are not used to identify or track individual users beyond this immediate security purpose.</p>
+
+<h3>3.9 Location and the café map</h3>
+<p>The café map can show cafés near you. Location is optional:</p>
+<ul>
+  <li>Voltresso asks for location permission only when you open the café map, and only "while using the app". It never uses location in the background.</li>
+  <li>When you allow it, the app reads your position once to centre the map and sort cafés by distance. Your position stays on your phone: it is <strong>not stored, not logged, not sent to our servers and not sent to analytics or crash reporting</strong>.</li>
+  <li>The café list comes from city packs built into the app from <strong>OpenStreetMap</strong> data (© OpenStreetMap contributors, Open Database Licence). Finding cafés does not send your position anywhere.</li>
+  <li>The map pictures (map tiles) are downloaded from <strong>OpenFreeMap</strong>. Like any website, OpenFreeMap receives your IP address and which part of the map is being shown, so it can tell roughly which area you are looking at. We send OpenFreeMap nothing else about you.</li>
+  <li>If you say no, the café map still opens, and you can turn location on or off at any time in your phone's settings.</li>
+</ul>
+
+<h3>3.10 Community submissions</h3>
+<p>You can suggest additions or corrections to Voltresso's catalogue (for example a machine, grinder, bean or recipe) and report an entry that looks wrong. We store what you submit (the details you enter and any source link) together with your account, so you can see its review status and so we can prevent abuse. Your name and email are not shown with a submission. If a submission is approved, its content becomes part of the catalogue that all users see.</p>
 
 <h2>4. Legal basis for processing (GDPR)</h2>
 <p>If you are in the EU, UK, or another GDPR-applicable jurisdiction, we rely on the following legal bases:</p>
@@ -191,6 +205,7 @@
     <tr><td>Google Custom Search</td><td>Web search results for Volt free tier</td><td>Global</td></tr>
     <tr><td>Google OAuth</td><td>Sign in with Google (if you choose this method)</td><td>Global</td></tr>
     <tr><td>Open Food Facts</td><td>Coffee bag barcode lookup</td><td>EU (France)</td></tr>
+    <tr><td>OpenFreeMap</td><td>Map tiles for the café map (receives IP address and map area shown)</td><td>Per provider</td></tr>
     <tr><td>Google Play Billing</td><td>Subscription payments (when Pro tier launches)</td><td>Per Google</td></tr>
     <tr><td>RevenueCat</td><td>Subscription management (when Pro tier launches)</td><td>United States</td></tr>
     <tr><td>Expo (EAS)</td><td>App build pipeline (does not process user data at runtime)</td><td>United States</td></tr>
@@ -214,6 +229,8 @@
   <li>Avatar images: deleted on account deletion (best-effort across all stored variants)</li>
   <li>IP rate-limiting records: auto-purged hourly</li>
   <li>Aggregate Volt usage counters (no message content): retained for billing-period accounting</li>
+  <li>Your position on the café map: never stored</li>
+  <li>Community submissions and reports: kept while they are part of the catalogue or its review history; when you delete your account they are kept without any link to you</li>
 </ul>
 
 <h2>8. AI processing disclosure</h2>
@@ -246,7 +263,8 @@
   <li>Your avatar image (across all formats)</li>
   <li>Aggregate Volt usage counters tied to your account</li>
 </ul>
-<p>Account deletion is effective immediately on our systems.</p>
+<p>Community submissions and reports you made are not deleted, because approved entries are part of the shared catalogue. Their link to your account is removed, so they can no longer be connected to you.</p>
+<p>Account deletion is effective immediately on our systems. You can also read how to delete your account on our <a href="delete-account.html">account deletion page</a>.</p>
 
 <div class="note">
 <p><strong>Important: third-party processor data.</strong> Some data held by third-party processors is not automatically erased by deleting your Voltresso account, because we cannot directly delete records inside their systems:</p>
@@ -307,7 +325,7 @@
 
 <footer>
 <p>Voltresso · Tarek Sayed · Serbia<br>
-Privacy Policy v1.0 · Effective June 21, 2026<br>
+Privacy Policy v1.1 · Effective December 22, 2026<br>
 <a href="terms.html">Terms of Service</a> · <a href="https://voltresso.vercel.app">Voltresso website</a></p>
 </footer>
 

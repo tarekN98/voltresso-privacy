@@ -171,7 +171,7 @@
   <h2>How to Request Deletion</h2>
 
   <div class="step">
-    <strong>Option 1 — In the app:</strong> Open Voltresso, go to <em>Profile → Settings → Delete Account</em>, and confirm the prompt. Your account and profile data are deleted immediately upon confirmation.
+    <strong>Option 1 — In the app:</strong> Open Voltresso, go to <em>Profile → Settings → Delete account</em>, confirm it is you, and confirm the prompt. Your account and the data listed below are deleted immediately.
   </div>
 
   <div class="step">
@@ -183,8 +183,13 @@
   <table>
   <tr><th>Data</th><th>Where it lives</th><th>Deleted on request?</th></tr>
   <tr><td>Profile (name, email, avatar, barista level)</td><td>Voltresso servers (Supabase)</td><td>Yes — permanently removed</td></tr>
-  <tr><td>Authentication credentials</td><td>Voltresso servers (Supabase Auth)</td><td>Yes — revoked immediately</td></tr>
-  <tr><td>Brew logs, custom recipes, saved recipes, streaks/XP</td><td>Your device only (local storage) — not synced to our servers</td><td>Not applicable — we hold no copy. Uninstalling the app or clearing app data removes this permanently on your device.</td></tr>
+  <tr><td>Sign-in details (email and password, or Google sign-in link)</td><td>Voltresso servers (Supabase Auth)</td><td>Yes — removed immediately</td></tr>
+  <tr><td>Brew logs (shots), custom recipes, saved recipes, saved and viewed beans, settings</td><td>Voltresso servers (Supabase), synced from the app</td><td>Yes — permanently removed</td></tr>
+  <tr><td>Profile photo</td><td>Voltresso servers (Supabase Storage)</td><td>Yes — permanently removed</td></tr>
+  <tr><td>Volt usage counters (no message content)</td><td>Voltresso servers (Supabase)</td><td>Yes — permanently removed</td></tr>
+  <tr><td>Catalogue suggestions and reports you submitted</td><td>Voltresso servers (Supabase)</td><td>Kept without any link to you, because approved entries are part of the shared catalogue</td></tr>
+  <tr><td>Data kept only on your phone (equipment choice, streaks, Volt chat, scanned bags)</td><td>Your phone</td><td>Removed when you delete the app or clear its data</td></tr>
+  <tr><td>Anonymous analytics and crash reports</td><td>PostHog and Sentry</td><td>Not linked to your account; kept under their retention policies. Email us with the subject "Full Erasure Request" and we will ask them to erase it within 30 days.</td></tr>
   </table>
 
   <h2>Retention Period</h2>
