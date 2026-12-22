@@ -1,209 +1,122 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Delete Your Account — Voltresso</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #050810;
-    --bg-panel: #0b0f1a;
-    --border: #1c2333;
-    --blue: #2b7fff;
-    --blue-bright: #5aa2ff;
-    --text: #e8ecf5;
-    --text-dim: #8b93a7;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--bg);
-    background-image:
-      linear-gradient(var(--border) 1px, transparent 1px),
-      linear-gradient(90deg, var(--border) 1px, transparent 1px);
-    background-size: 48px 48px;
-    background-attachment: fixed;
-    color: var(--text);
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-    line-height: 1.65;
-  }
-  header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 22px 32px;
-    border-bottom: 1px solid var(--border);
-    max-width: 880px;
-    margin: 0 auto;
-  }
-  .logo { display: flex; align-items: center; gap: 10px; }
-  .logo-mark {
-    width: 32px; height: 32px;
-    border: 1.5px solid var(--blue);
-    border-radius: 8px;
-    display: flex; align-items: center; justify-content: center;
-    color: var(--blue-bright);
-    font-size: 16px;
-  }
-  .logo-word {
-    font-family: 'Anton', sans-serif;
-    letter-spacing: 3px;
-    font-size: 18px;
-    color: var(--text);
-  }
-  main {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 48px 32px 100px;
-  }
-  .eyebrow {
-    display: inline-block;
-    border: 1px solid var(--border);
-    background: rgba(43,127,255,0.06);
-    color: var(--blue-bright);
-    font-size: 12px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    padding: 6px 14px;
-    border-radius: 999px;
-    margin-bottom: 20px;
-  }
-  h1 {
-    font-family: 'Anton', sans-serif;
-    font-weight: 400;
-    text-transform: uppercase;
-    font-size: 42px;
-    line-height: 1.05;
-    letter-spacing: 0.5px;
-    margin: 0 0 8px;
-  }
-  .subtitle {
-    color: var(--text-dim);
-    font-size: 15px;
-    margin-bottom: 36px;
-  }
-  h2 {
-    font-family: 'Anton', sans-serif;
-    font-weight: 400;
-    text-transform: uppercase;
-    letter-spacing: 1px;
-    font-size: 20px;
-    color: var(--blue-bright);
-    margin-top: 48px;
-    margin-bottom: 16px;
-  }
-  p { color: var(--text); font-size: 15.5px; }
-  .step {
-    background: var(--bg-panel);
-    border: 1px solid var(--border);
-    border-left: 3px solid var(--blue);
-    border-radius: 10px;
-    padding: 18px 20px;
-    margin: 14px 0;
-  }
-  .step strong { color: var(--blue-bright); }
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    margin: 16px 0;
-    background: var(--bg-panel);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    overflow: hidden;
-    font-size: 14.5px;
-  }
-  th, td {
-    text-align: left;
-    padding: 12px 14px;
-    border-bottom: 1px solid var(--border);
-    vertical-align: top;
-  }
-  th {
-    color: var(--blue-bright);
-    text-transform: uppercase;
-    font-size: 11.5px;
-    letter-spacing: 1px;
-    font-weight: 600;
-  }
-  tr:last-child td { border-bottom: none; }
-  .note {
-    font-size: 14px;
-    color: var(--text-dim);
-    background: rgba(43,127,255,0.06);
-    border: 1px solid var(--border);
-    padding: 14px 18px;
-    border-radius: 10px;
-    margin-top: 28px;
-  }
-  a { color: var(--blue-bright); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  footer {
-    margin-top: 56px;
-    font-size: 13px;
-    color: var(--text-dim);
-    border-top: 1px solid var(--border);
-    padding-top: 20px;
-    max-width: 720px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Your Account | Voltresso</title>
+  <meta name="theme-color" content="#050508">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="assets/legal.css">
 </head>
 <body>
+<a class="skip" href="#content">Skip to content</a>
 
-<header>
-  <div class="logo">
-    <div class="logo-mark">⚡</div>
-    <div class="logo-word">VOLTRESSO</div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Voltresso legal home">
+      <img src="assets/voltresso-mark.png" alt="" width="30" height="30">
+      <span class="wordmark">VOLTRESSO</span>
+    </a>
+    <nav class="site-nav" aria-label="Legal pages">
+      <a href="index.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="delete-account.html" aria-current="page">Delete account</a>
+    </nav>
   </div>
 </header>
 
-<main>
-  <span class="eyebrow">Account &amp; Data</span>
-  <h1>Delete Your Account</h1>
-  <p class="subtitle">Voltresso — developer: Tarek Sayed</p>
+<main id="content" class="wrap">
+  <div class="layout">
+    <div class="page-head">
+      <p class="kicker">Account and data</p>
+      <h1>Delete Your Account</h1>
+      <p class="meta">Voltresso · Developer: Tarek Sayed</p>
+      <p class="meta">Last updated: December 22, 2026</p>
+    </div>
 
-  <p>You can request deletion of your Voltresso account and associated data at any time, in either of the two ways below.</p>
+    <nav class="toc toc-side" aria-label="On this page">
+      <p class="toc-title">On this page</p>
+      <ol>
+        <li><a href="#how-to-request-deletion">How to Request Deletion</a></li>
+        <li><a href="#what-gets-deleted">What Gets Deleted</a></li>
+        <li><a href="#retention-period">Retention Period</a></li>
+      </ol>
+    </nav>
 
-  <h2>How to Request Deletion</h2>
+    <div>
+      <details class="toc toc-fold">
+        <summary>On this page</summary>
+        <ol>
+        <li><a href="#how-to-request-deletion">How to Request Deletion</a></li>
+        <li><a href="#what-gets-deleted">What Gets Deleted</a></li>
+        <li><a href="#retention-period">Retention Period</a></li>
+        </ol>
+      </details>
+
+      <article class="prose">
+<p>You can request deletion of your Voltresso account and associated data at any time, in either of the two ways below.</p>
+
+  <h2 id="how-to-request-deletion">How to Request Deletion</h2>
 
   <div class="step">
-    <strong>Option 1 — In the app:</strong> Open Voltresso, go to <em>Profile → Settings → Delete account</em>, confirm it is you, and confirm the prompt. Your account and the data listed below are deleted immediately.
+    <strong>Option 1 (in the app):</strong> Open Voltresso, go to <em>Profile → Settings → Delete account</em>, confirm it is you, and confirm the prompt. Your account and the data listed below are deleted immediately.
   </div>
 
   <div class="step">
-    <strong>Option 2 — By email:</strong> Send a request to <a href="mailto:voltresso@zohomail.eu">voltresso@zohomail.eu</a> from the email address associated with your account, with the subject line "Account Deletion Request." Requests submitted this way are processed within 30 days.
+    <strong>Option 2 (by email):</strong> Send a request to <a href="mailto:voltresso@zohomail.eu">voltresso@zohomail.eu</a> from the email address associated with your account, with the subject line "Account Deletion Request." Requests submitted this way are processed within 30 days.
   </div>
 
-  <h2>What Gets Deleted</h2>
+  <h2 id="what-gets-deleted">What Gets Deleted</h2>
 
-  <table>
+  <div class="table-wrap"><table>
   <tr><th>Data</th><th>Where it lives</th><th>Deleted on request?</th></tr>
-  <tr><td>Profile (name, email, avatar, barista level)</td><td>Voltresso servers (Supabase)</td><td>Yes — permanently removed</td></tr>
-  <tr><td>Sign-in details (email and password, or Google sign-in link)</td><td>Voltresso servers (Supabase Auth)</td><td>Yes — removed immediately</td></tr>
-  <tr><td>Brew logs (shots), custom recipes, saved recipes, saved and viewed beans, settings</td><td>Voltresso servers (Supabase), synced from the app</td><td>Yes — permanently removed</td></tr>
-  <tr><td>Profile photo</td><td>Voltresso servers (Supabase Storage)</td><td>Yes — permanently removed</td></tr>
-  <tr><td>Volt usage counters (no message content)</td><td>Voltresso servers (Supabase)</td><td>Yes — permanently removed</td></tr>
+  <tr><td>Profile (name, email, avatar, barista level)</td><td>Voltresso servers (Supabase)</td><td>Yes, permanently removed</td></tr>
+  <tr><td>Sign-in details (email and password, or Google sign-in link)</td><td>Voltresso servers (Supabase Auth)</td><td>Yes, removed immediately</td></tr>
+  <tr><td>Brew logs (shots), custom recipes, saved recipes, saved and viewed beans, settings</td><td>Voltresso servers (Supabase), synced from the app</td><td>Yes, permanently removed</td></tr>
+  <tr><td>Profile photo</td><td>Voltresso servers (Supabase Storage)</td><td>Yes, permanently removed</td></tr>
+  <tr><td>Volt usage counters (no message content)</td><td>Voltresso servers (Supabase)</td><td>Yes, permanently removed</td></tr>
   <tr><td>Catalogue suggestions and reports you submitted</td><td>Voltresso servers (Supabase)</td><td>Kept without any link to you, because approved entries are part of the shared catalogue</td></tr>
   <tr><td>Data kept only on your phone (equipment choice, streaks, Volt chat, scanned bags)</td><td>Your phone</td><td>Removed when you delete the app or clear its data</td></tr>
   <tr><td>Anonymous analytics and crash reports</td><td>PostHog and Sentry</td><td>Not linked to your account; kept under their retention policies. Email us with the subject "Full Erasure Request" and we will ask them to erase it within 30 days.</td></tr>
-  </table>
+  </table></div>
 
-  <h2>Retention Period</h2>
-  <p>Deletion is immediate. Voltresso does not run automated database backups, so once your account is deleted it is removed from our systems in full — there is no backup copy that persists afterward.</p>
+  <h2 id="retention-period">Retention Period</h2>
+  <p>Deletion is immediate. Voltresso does not run automated database backups, so once your account is deleted it is removed from our systems in full. There is no backup copy that persists afterward.</p>
 
   <div class="note">
     <strong>Note:</strong> Voltresso does not currently offer deletion of individual data types without deleting the full account. All account data is deleted as a single request.
   </div>
-
-  <footer>
-    Voltresso · Contact: <a href="mailto:voltresso@zohomail.eu">voltresso@zohomail.eu</a><br>
-    See also our <a href="https://tarekn98.github.io/voltresso-privacy">Privacy Policy</a> and <a href="https://tarekn98.github.io/voltresso-privacy/terms.html">Terms of Service</a>.
-  </footer>
+      </article>
+    </div>
+  </div>
 </main>
 
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html" aria-label="Voltresso legal home">
+        <img src="assets/voltresso-mark.png" alt="" width="30" height="30">
+        <span class="wordmark">VOLTRESSO</span>
+      </a>
+      <p>Voltresso · Tarek Sayed · Serbia</p>
+      <p>Account deletion page · Last updated December 22, 2026</p>
+    </div>
+    <div>
+      <p class="foot-title">Legal</p>
+      <ul class="foot-links">
+          <li><a href="index.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="delete-account.html" aria-current="page">Delete account</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="foot-title">Contact</p>
+      <ul class="foot-links">
+        <li><a href="mailto:voltresso@zohomail.eu">voltresso@zohomail.eu</a></li>
+        <li><a href="https://voltresso.vercel.app">Voltresso website</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
 </body>
 </html>
