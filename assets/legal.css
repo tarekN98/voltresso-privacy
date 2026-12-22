@@ -52,7 +52,7 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--link); outline
 }
 .skip:focus { top: 12px; }
 
-.wrap { width: 100%; max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.wrap { width: 100%; max-width: 1064px; margin: 0 auto; padding: 0 24px; }
 
 /* ── Header ─────────────────────────────────────────────────────────── */
 .site-header {
@@ -84,7 +84,7 @@ h1 { color: var(--text1); font-size: clamp(32px, 5vw, 46px); line-height: 1.08; 
 /* ── Layout: contents column beside the reading column ─────────────── */
 .layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px; padding-bottom: 72px; }
 @media (min-width: 1000px) {
-  .layout { grid-template-columns: 232px minmax(0, 720px); gap: 64px; justify-content: center; }
+  .layout { grid-template-columns: 232px minmax(0, 720px); column-gap: 64px; row-gap: 0; justify-content: center; }
   .page-head { grid-column: 1 / -1; }
 }
 
