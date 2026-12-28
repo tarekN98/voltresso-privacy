@@ -31,7 +31,7 @@
     <div class="page-head">
       <p class="kicker">Legal</p>
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective: December 23, 2026 · Last updated: December 23, 2026</p>
+      <p class="meta">Effective: December 28, 2026 · Last updated: December 28, 2026</p>
     </div>
 
     <nav class="toc toc-side" aria-label="On this page">
@@ -128,7 +128,7 @@
 <h3>3.4 Volt AI data</h3>
 <p>Voltresso includes an in-app brewing companion called <strong>Volt</strong>, available in two tiers:</p>
 
-<p><strong>Volt Local</strong> (free, default): Runs entirely on your device. It does not send any data to any server. Your conversations with Volt Local never leave your phone.</p>
+<p><strong>Volt Local</strong> (free, default): Runs on your device, and your conversations with Volt Local stay on your phone. The one exception is a <strong>free web answer</strong>: when you ask Volt to look something up on the web, the text of that question is sent to our server and from there to our search provider (see Section 3.6). Nothing else from the conversation is sent.</p>
 
 <p><strong>Volt Pro</strong> (paid, not yet active, planned for a future release): When activated, Volt Pro routes your messages through our Supabase Edge Function proxy to <strong>Anthropic's Claude API</strong>. The messages we send to Anthropic include:</p>
 <ul>
@@ -152,13 +152,13 @@
 </ul>
 
 <h3>3.6 Search queries</h3>
-<p>When the free tier of Volt performs a web search for product or coffee information, your search query is sent to <strong>Google Custom Search</strong> (Google's search API). The search query itself and the requesting IP address are visible to Google. We do not send your account information to Google.</p>
+<p>When you ask Volt for a web answer, the text of your question goes to our server, which sends only that text to <strong>Brave Search</strong> (Brave Software, Inc.). Our server makes the request, so Brave sees the question and our server's address, not your IP address, account or device. We do not store the results. We count how many web answers each account uses, to keep within the limit; that count holds no question text. Before we moved to Brave, this search went to Google Custom Search.</p>
 
 <h3>3.7 Device and usage data</h3>
 <p>When you have analytics enabled (you can opt out at any time in Settings):</p>
 <ul>
-  <li><strong>PostHog</strong> (our analytics provider) automatically receives anonymous data about device model, operating system version, app version, locale, timezone, screen size, network type, and an anonymous device identifier. PostHog also receives the names of events that occur in the app (e.g., "sign_up", "brew_logged", "recipe_saved") with minimal context.</li>
-  <li>We do <strong>not</strong> attach your email, name, or account ID to PostHog events. Events are tied only to an anonymous device-level identifier.</li>
+  <li><strong>PostHog</strong> (our analytics provider) automatically receives data about device model, operating system version, app version, locale, timezone, screen size, network type, and a random device identifier. PostHog also receives the names of events that occur in the app (e.g., "sign_up", "brew_logged", "recipe_saved") with minimal context.</li>
+  <li>If you are signed in, PostHog also receives your <strong>Voltresso account ID</strong> (a random code, not your email or name), so we can count returning users across your devices. We <strong>never</strong> send your email, name or brewing notes to PostHog. Nothing is sent to PostHog until you say yes to analytics, and nothing more is sent after you turn it off.</li>
 </ul>
 
 <p>For diagnostic purposes (always-on, used to fix bugs):</p>
@@ -205,6 +205,15 @@
   <li><strong>Fingerprint or face unlock</strong>: only if you turn on app lock in Settings. Your phone checks it; Voltresso never receives your fingerprint or face data.</li>
 </ul>
 
+<h3>3.13 Café owners and staff</h3>
+<p>This applies only if you claim a café or work its loyalty card in Voltresso. These features are being tested and may not be open to everyone yet.</p>
+<ul>
+  <li><strong>Claiming a café</strong>: we store the café's name, your role there and the contact detail you give us, together with your account, so we can check that you really run the café. We contact you only about the claim.</li>
+  <li><strong>Running a loyalty card</strong>: we store your café's card settings (name, hours, reward, number of stamps), which staff accounts belong to the café and the label you give each staff phone, and a log of stamps and rewards (when, which card, which staff account).</li>
+  <li><strong>Customers' loyalty cards</strong> are not linked to a Voltresso account, name, email or phone number. A card is a random code kept on the customer's phone.</li>
+  <li>This data is stored by Supabase in the European Union (Ireland). When you delete your café account, your claims and staff access are deleted; a café with no owner left stops offering cards.</li>
+</ul>
+
 <h2 id="4-legal-basis-for-processing-gdpr">4. Legal basis for processing (GDPR)</h2>
 <p>If you are in the EU, UK, or another GDPR-applicable jurisdiction, we rely on the following legal bases:</p>
 <ul>
@@ -226,7 +235,7 @@
     <tr><td>Anthropic</td><td>AI processing for Volt Pro (paid tier only)</td><td>United States</td></tr>
     <tr><td>Sentry</td><td>Crash and error monitoring</td><td>United States</td></tr>
     <tr><td>PostHog</td><td>Product analytics (opt-in/out in Settings)</td><td>United States</td></tr>
-    <tr><td>Google Custom Search</td><td>Web search results for Volt free tier</td><td>Global</td></tr>
+    <tr><td>Brave Search</td><td>Web answers for Volt (receives the question text only, from our server)</td><td>United States</td></tr>
     <tr><td>Google OAuth</td><td>Sign in with Google (if you choose this method)</td><td>Global</td></tr>
     <tr><td>Open Food Facts</td><td>Coffee bag barcode lookup</td><td>EU (France)</td></tr>
     <tr><td>OpenFreeMap</td><td>Map tiles for the café map (receives IP address and map area shown)</td><td>Per provider</td></tr>
@@ -260,7 +269,7 @@
 
 <h2 id="8-ai-processing-disclosure">8. AI processing disclosure</h2>
 <p>Voltresso uses artificial intelligence in two distinct ways:</p>
-<p><strong>Volt Local (free tier)</strong>: A deterministic, on-device assistant. It does not call any AI API. Your conversations with Volt Local never leave your device.</p>
+<p><strong>Volt Local (free tier)</strong>: A deterministic, on-device assistant. It does not call any AI API. Your conversations with Volt Local stay on your device, except the text of a question you send as a free web answer (see Section 3.6).</p>
 <p><strong>Volt Pro (paid tier, not yet live)</strong>: When activated, Volt Pro uses <strong>Claude (Anthropic's large language model)</strong>. The data sent to Anthropic is described in Section 3.4 above. Volt Pro's output is intended as brewing advice and educational content. It is not infallible. Do not rely on Volt's responses for medical, legal, financial, or other consequential decisions.</p>
 <p>You can opt out of Volt Pro at any time by not subscribing, by canceling your subscription, or by deleting your account. The free tier of Volt (Volt Local) does not involve any external AI service.</p>
 
@@ -288,13 +297,13 @@
   <li>Your avatar image (across all formats)</li>
   <li>Aggregate Volt usage counters tied to your account</li>
 </ul>
-<p>Community submissions and reports you made are not deleted, because approved entries are part of the shared catalogue. Their link to your account is removed, so they can no longer be connected to you.</p>
+<p>Suggestions you sent that were not approved (still waiting for review, or rejected) are deleted with your account. Approved entries and reports are not deleted, because they are part of the shared catalogue. Their link to your account is removed, so they can no longer be connected to you.</p>
 <p>Account deletion is effective immediately on our systems. You can also read how to delete your account on our <a href="delete-account.html">account deletion page</a>.</p>
 
 <div class="note">
 <p><strong>Important: third-party processor data.</strong> Some data held by third-party processors is not automatically erased by deleting your Voltresso account, because we cannot directly delete records inside their systems:</p>
 <ul>
-  <li><strong>PostHog</strong> retains anonymous analytics events per their retention policy</li>
+  <li><strong>PostHog</strong> retains analytics events, linked to your account ID if you were signed in, per their retention policy</li>
   <li><strong>Sentry</strong> retains anonymized error events per their retention policy</li>
   <li><strong>Anthropic</strong> may retain Volt Pro transcripts for up to 30 days per their standard API terms</li>
   <li><strong>Google Play / RevenueCat</strong> retain billing and entitlement records per their policies (when Pro launches)</li>
@@ -360,7 +369,7 @@
         <span class="wordmark">VOLTRESSO</span>
       </a>
       <p>Voltresso · Tarek Sayed · Serbia</p>
-      <p>Privacy Policy v1.3 · Effective December 23, 2026</p>
+      <p>Privacy Policy v1.4 · Effective December 28, 2026</p>
     </div>
     <div>
       <p class="foot-title">Legal</p>
