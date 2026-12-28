@@ -128,7 +128,7 @@
 <h3>3.4 Volt AI data</h3>
 <p>Voltresso includes an in-app brewing companion called <strong>Volt</strong>, available in two tiers:</p>
 
-<p><strong>Volt Local</strong> (free, default): Runs on your device, and your conversations with Volt Local stay on your phone. The one exception is a <strong>free web answer</strong>: when you ask Volt to look something up on the web, the text of that question is sent to our server and from there to our search provider (see Section 3.6). Nothing else from the conversation is sent.</p>
+<p><strong>Volt Local</strong> (free, default): Runs on your device, and your conversations with Volt Local stay on your phone. The one exception is a <strong>free web answer</strong>: when you ask Volt to look something up on the web, the text of that question is sent to our server and from there to Wikipedia and Open Food Facts (see Section 3.6). Nothing else from the conversation is sent.</p>
 
 <p><strong>Volt Pro</strong> (paid, not yet active, planned for a future release): When activated, Volt Pro routes your messages through our Supabase Edge Function proxy to <strong>Anthropic's Claude API</strong>. The messages we send to Anthropic include:</p>
 <ul>
@@ -152,7 +152,7 @@
 </ul>
 
 <h3>3.6 Search queries</h3>
-<p>When you ask Volt for a web answer, the text of your question goes to our server, which sends only that text to <strong>Brave Search</strong> (Brave Software, Inc.). Our server makes the request, so Brave sees the question and our server's address, not your IP address, account or device. We do not store the results. We count how many web answers each account uses, to keep within the limit; that count holds no question text. Before we moved to Brave, this search went to Google Custom Search.</p>
+<p>When you ask Volt for a web answer, the text of your question goes to our server, which sends only that text to two free, open sources: <strong>Wikipedia</strong> (Wikimedia Foundation) and <strong>Open Food Facts</strong> (a French non-profit). Our server makes the request, so they see the question and our server's address, not your IP address, account or device. We do not store the results. We count how many web answers each account uses, to keep within the limit; that count holds no question text. We no longer use Google Custom Search or any paid search service.</p>
 
 <h3>3.7 Device and usage data</h3>
 <p>When you have analytics enabled (you can opt out at any time in Settings):</p>
@@ -235,7 +235,8 @@
     <tr><td>Anthropic</td><td>AI processing for Volt Pro (paid tier only)</td><td>United States</td></tr>
     <tr><td>Sentry</td><td>Crash and error monitoring</td><td>United States</td></tr>
     <tr><td>PostHog</td><td>Product analytics (opt-in/out in Settings)</td><td>United States</td></tr>
-    <tr><td>Brave Search</td><td>Web answers for Volt (receives the question text only, from our server)</td><td>United States</td></tr>
+    <tr><td>Wikipedia (Wikimedia Foundation)</td><td>Web answers for Volt (receives the question text only, from our server)</td><td>United States</td></tr>
+    <tr><td>Open Food Facts</td><td>Web answers for Volt and bag barcode lookups (receives the question text or barcode only)</td><td>France</td></tr>
     <tr><td>Google OAuth</td><td>Sign in with Google (if you choose this method)</td><td>Global</td></tr>
     <tr><td>Open Food Facts</td><td>Coffee bag barcode lookup</td><td>EU (France)</td></tr>
     <tr><td>OpenFreeMap</td><td>Map tiles for the café map (receives IP address and map area shown)</td><td>Per provider</td></tr>
