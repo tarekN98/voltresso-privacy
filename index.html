@@ -31,7 +31,7 @@
     <div class="page-head">
       <p class="kicker">Legal</p>
       <h1>Privacy Policy</h1>
-      <p class="meta">Effective: December 28, 2026 · Last updated: December 28, 2026</p>
+      <p class="meta">Effective: December 29, 2026 · Last updated: December 29, 2026</p>
     </div>
 
     <nav class="toc toc-side" aria-label="On this page">
@@ -98,9 +98,10 @@
   <li><strong>Email address</strong>: used as your account identifier and for password reset</li>
   <li><strong>Password</strong>: securely hashed by our authentication provider (Supabase Auth); we never see, store, or log your raw password</li>
   <li><strong>Display name</strong>: what you choose to be called in the app</li>
-  <li><strong>Avatar</strong>: either a preset avatar or a photo you upload (see Section 3.5 below)</li>
+  <li><strong>Profile photo</strong>: a photo you choose, or your Google account photo if you choose it (see below and Section 3.5). It shows on your Profile and on your coffee passport.</li>
+  <li><strong>Passport signature</strong>: the name you type to sign your coffee passport and the handwriting style you pick. It is typed text, never a drawing of your real signature.</li>
 </ul>
-<p>If you sign in with Google, we additionally receive from Google your <strong>Google account identifier, name, and profile photo URL</strong>. We do not receive your Google password or access any other Google data.</p>
+<p>If you sign in with Google, we receive from Google your <strong>Google account identifier, name, and a link to your Google profile photo</strong>. We do not receive your Google password or access any other Google data. We do not use your Google photo unless you choose "Use my Google photo" in Passport details; it is then loaded from Google's servers, so Google can see that the photo was requested. You can change or remove it at any time. Accounts created before December 28, 2026 with Google may already show the Google photo; you can change or remove it the same way.</p>
 
 <h3>3.2 Brewing data</h3>
 <p>To deliver Voltresso's core function (helping you brew better coffee), we store the brewing data you create in the app:</p>
@@ -147,7 +148,8 @@
 <h3>3.5 Camera and photos</h3>
 <p>Voltresso uses your camera and your phone's photo picker for two purposes:</p>
 <ul>
-  <li><strong>Avatar upload</strong>: When you choose a profile picture, your phone's own photo picker opens. Voltresso receives only the one photo you pick and has no access to the rest of your photo library, so it does not ask for photo library permission. The photo is uploaded to our Supabase Storage and stored at a path tied to your user ID. The avatar storage bucket is publicly readable (anyone with the exact URL can fetch the image), so you should treat your uploaded avatar as content you are comfortable being potentially shareable.</li>
+  <li><strong>Avatar upload</strong>: When you choose a profile picture, your phone's own photo picker opens. Voltresso receives only the one photo you pick and has no access to the rest of your photo library, so it does not ask for photo library permission. The photo is uploaded to our Supabase Storage and stored at a path tied to your user ID. The avatar storage bucket is publicly readable (anyone with the exact URL can fetch the image), so you should treat your uploaded avatar as content you are comfortable being potentially shareable. You can remove your photo at any time in Passport details. Removing it deletes the uploaded photo from our storage.</li>
+  <li><strong>Sharing your coffee passport</strong>: the picture shows your name, signature, level, gear and stamps, and your photo only if you choose "With photo". It never shows your passport number, email address or location.</li>
   <li><strong>Bag barcode scanning</strong>: When you scan a coffee bag barcode, your device camera reads the barcode number. No photo is taken, stored, or uploaded; only the decoded barcode number leaves your device. The barcode is sent to the open-data project <strong>Open Food Facts</strong> (operated by a French non-profit) to look up product information.</li>
 </ul>
 
@@ -259,7 +261,8 @@
 <p>Specific retention details:</p>
 <ul>
   <li>Brew logs, recipes, saved items, settings, profile: kept while your account exists; deleted on account deletion</li>
-  <li>Avatar images: deleted on account deletion (best-effort across all stored variants)</li>
+  <li>Avatar images: deleted when you remove your photo or delete your account (best-effort across all stored variants)</li>
+  <li>Passport signature: until you change it or delete your account</li>
   <li>IP rate-limiting records: auto-purged hourly</li>
   <li>Aggregate Volt usage counters (no message content): retained for billing-period accounting</li>
   <li>Your position on the café map: never stored</li>
@@ -369,7 +372,7 @@
         <span class="wordmark">VOLTRESSO</span>
       </a>
       <p>Voltresso · Tarek Sayed · Serbia</p>
-      <p>Privacy Policy v1.4 · Effective December 28, 2026</p>
+      <p>Privacy Policy v1.5 · Effective December 29, 2026</p>
     </div>
     <div>
       <p class="foot-title">Legal</p>
